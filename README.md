@@ -63,5 +63,5 @@ Além dos conceitos de POO, este projeto também marcou meu primeiro contato com
 
 Estudante de Ciência da Computação • IFRS
 
-- GitHub: https://github.com/alvesdanieldiemer-png
+- GitHub: https://github.com/Daniel-Diemer
 - LinkedIn: https://www.linkedin.com/in/daniel-diemer-alves-149689347/
